@@ -37,5 +37,8 @@ It uses a DHT22 sensor to measure temperature and humidity and displays the read
 ## Simulation
 Developed and tested using Wokwi.
 
+## Wokwi Simulation
+[Click here to view the project](https://wokwi.com/projects/482760889751451649)
+
 ## Author
 Shalini M K
